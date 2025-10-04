@@ -32,7 +32,9 @@ Prerequisites & Installation
 To begin engaging with the Atryum Framework:
 
 1. Clone this repository:
- https://github.com/SumanAtryum/Atryum-framework-.wiki.git
+https://github.com/SumanAtryum/Atryum-framework-
+![1000041571](https://github.com/user-attachments/assets/6f753ec0-a648-40c8-80cd-9a0251f1212a)
+
 2. Explore the core literature: Start with the official paper (link above).
 3. Join the discussion: Use the Discussions tab to pose questions and share insights.
 
