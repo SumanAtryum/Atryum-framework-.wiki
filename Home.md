@@ -5,7 +5,7 @@ Time is an Illusion: The Atryum Framework and the Static Nature of Reality
 The Atryum Framework is a fundamental paradigm shift in our understanding of time, consciousness, and physical reality. It posits that time is not a fundamental component of the universe but an emergent property of conscious navigation within a static, four-dimensional manifold. This framework provides a complete, deterministic model that resolves the century-old conflict between the static block universe of relativity and our dynamic conscious experience.
 
 Official Publication:
-Subba, S. (2025). The Atryum Framework: Time is an Illusion: The Atryum Framework and the Static Nature of Reality. Zenodo.
+Subba, S. (2025). Time is an Illusion: The Atryum Framework and the Static Nature of Reality. Zenodo.
 🔗 https://doi.org/10.5281/zenodo.17172547
 
 ---
